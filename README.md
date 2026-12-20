@@ -4,7 +4,7 @@ Welcome to my personal portfolio repository! This project showcases my journey a
 
 ## 🌐 Live Portfolio
 
-[Visit My Portfolio](ADD_YOUR_LIVE_PORTFOLIO_LINK_HERE)
+[Visit My Portfolio](https://portfolio-divyanshi-b9e0.vercel.app/)
 
 ## 👩‍💻 About Me
 
